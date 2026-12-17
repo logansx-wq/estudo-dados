@@ -4,7 +4,7 @@
 Este estudo demonstra a construção de um pipeline de dados end-to-end aplicando os conceitos da Arquitetura Medalhão (Bronze, Silver e Gold). O objetivo é simular o fluxo de ingestão, higienização e modelagem analítica de dados reais e despadronizados oriundos de litígios de consumo.
 
 ## Objetivo do estudo
-=======
+
 # Pipeline ETL: Arquitetura Medalhão (litígio entre consumidores)
 
 Este estudo demonstra a construção de um pipeline de dados end-to-end aplicando os conceitos da Arquitetura Medalhão (Bronze, Silver e Gold). O objetivo é simular o fluxo de ingestão, higienização e modelagem analítica de dados reais e despadronizados oriundos de litígios de consumo.
@@ -19,19 +19,11 @@ O estudo está dividido em três camadas de maturidade de dados:
 
 ### Camada Bronze (Dados Brutos)
 <img width="617" height="61" alt="image" src="https://github.com/user-attachments/assets/1c615638-e133-4b23-84d2-b9ca7a87cb97" />
-<<<<<<< Updated upstream
-
-=======
-
 * **Fonte:** Arquivo CSV simulando extrações de sistemas de atendimento ao consumidor.
 * **Características:** Dados exatamente como vieram da fonte, contendo erros de tipagem, formatos de data inconsistentes, valores nulos e falta de padronização nas strings (nomes de empresas com diferentes grafias).
 
 ### Camada Silver (Limpeza e Padronização)
 <img width="678" height="71" alt="image" src="https://github.com/user-attachments/assets/99546e5d-00c9-4bb0-97aa-dac07ab45f39" />
-<<<<<<< Updated upstream
-
-=======
-
 * **Ferramenta:** Python (Pandas).
 * **Processamento:** 
   * Unificação de strings e remoção de espaços em branco (padronização de réus e estados).
