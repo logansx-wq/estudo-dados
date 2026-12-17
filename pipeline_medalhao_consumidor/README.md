@@ -1,4 +1,4 @@
-<<<<<<< Updated upstream
+
 # Pipeline ETL: Arquitetura Medalhão (litígio consumidores)
 
 Este estudo demonstra a construção de um pipeline de dados end-to-end aplicando os conceitos da Arquitetura Medalhão (Bronze, Silver e Gold). O objetivo é simular o fluxo de ingestão, higienização e modelagem analítica de dados reais e despadronizados oriundos de litígios de consumo.
@@ -10,7 +10,7 @@ Este estudo demonstra a construção de um pipeline de dados end-to-end aplicand
 Este estudo demonstra a construção de um pipeline de dados end-to-end aplicando os conceitos da Arquitetura Medalhão (Bronze, Silver e Gold). O objetivo é simular o fluxo de ingestão, higienização e modelagem analítica de dados reais e despadronizados oriundos de litígios de consumo.
 
 ## Objetivo do Projeto
->>>>>>> Stashed changes
+
 Processar uma base de dados crua, aplicando regras de negócio e limpeza estrutural em Python, para finalmente disponibilizar a informação num Banco de Dados Relacional (SQL Server) modelado em Star Schema, pronto para consumo via ferramentas de Business Intelligence (Power BI).
 
 ## Arquitetura e Fluxo de Dados
@@ -22,7 +22,7 @@ O estudo está dividido em três camadas de maturidade de dados:
 <<<<<<< Updated upstream
 
 =======
->>>>>>> Stashed changes
+
 * **Fonte:** Arquivo CSV simulando extrações de sistemas de atendimento ao consumidor.
 * **Características:** Dados exatamente como vieram da fonte, contendo erros de tipagem, formatos de data inconsistentes, valores nulos e falta de padronização nas strings (nomes de empresas com diferentes grafias).
 
@@ -31,7 +31,7 @@ O estudo está dividido em três camadas de maturidade de dados:
 <<<<<<< Updated upstream
 
 =======
->>>>>>> Stashed changes
+
 * **Ferramenta:** Python (Pandas).
 * **Processamento:** 
   * Unificação de strings e remoção de espaços em branco (padronização de réus e estados).
